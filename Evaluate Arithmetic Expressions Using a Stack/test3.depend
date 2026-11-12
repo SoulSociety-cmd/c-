@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1794526901 source:c:\c++\test3\main.cpp
+	<iostream>
+	<stack>
+	<algorithm>
+	<string>
+	<cctype>
+
